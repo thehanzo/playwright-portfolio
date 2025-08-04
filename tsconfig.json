@@ -1,0 +1,22 @@
+{
+    "compilerOptions": {
+        "lib": [
+            "dom",
+            "es2021"
+        ],
+        "typeRoots": [
+            "./node_modules/@types",
+            "src/utils/types"
+        ],
+        "resolveJsonModule": true,
+        "baseUrl": ".",
+        "paths": {
+            "@pages/*": ["src/pages/*"],
+            "@components/*": ["src/components/*"],
+            "@env": ["env.ts"],
+            "@test-data/*": ["src/test-data/*"],
+            "@fixtures/*": ["src/fixtures/*"],
+            "@utils/*": ["src/utils/*"]
+        }
+    }
+}

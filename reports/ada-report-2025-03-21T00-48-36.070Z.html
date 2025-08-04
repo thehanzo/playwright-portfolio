@@ -1,0 +1,282 @@
+
+      <!DOCTYPE html>
+      <html lang="en">
+      <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>ADA Compliance Report for https://harrylatino.com</title>
+        <style>
+          body { font-family: Arial, sans-serif; line-height: 1.6; margin: 0; padding: 20px; color: #333; }
+          h1, h2, h3 { color: #2c3e50; }
+          .container { max-width: 1200px; margin: 0 auto; }
+          .score { font-size: 2em; font-weight: bold; }
+          .good { color: #27ae60; }
+          .average { color: #f39c12; }
+          .poor { color: #e74c3c; }
+          .summary { display: flex; gap: 20px; margin-bottom: 20px; }
+          .summary-box { padding: 15px; border-radius: 4px; width: 150px; text-align: center; }
+          .critical { background-color: #e74c3c; color: white; }
+          .serious { background-color: #f39c12; color: white; }
+          .moderate { background-color: #3498db; color: white; }
+          .minor { background-color: #95a5a6; color: white; }
+          table { width: 100%; border-collapse: collapse; margin-bottom: 20px; }
+          th, td { padding: 12px 15px; text-align: left; border-bottom: 1px solid #ddd; }
+          th { background-color: #f8f9fa; }
+          .element-code { font-family: monospace; background-color: #f8f9fa; padding: 10px; border-radius: 4px; overflow-x: auto; }
+          .fix { background-color: #f8f9fa; padding: 10px; border-radius: 4px; white-space: pre-line; }
+          .category { margin-top: 40px; }
+        </style>
+      </head>
+      <body>
+        <div class="container">
+          <h1>ADA Compliance Report</h1>
+          <p><strong>URL:</strong> https://harrylatino.com</p>
+          <p><strong>Date:</strong> 2025-03-21T00:48:36.068Z</p>
+          
+          <h2>Compliance Score: <span class="score good">96.5</span>/100</h2>
+          
+          <h2>Summary</h2>
+          <div class="summary">
+            <div class="summary-box critical">
+              <h3>1</h3>
+              <p>Critical</p>
+            </div>
+            <div class="summary-box serious">
+              <h3>1</h3>
+              <p>Serious</p>
+            </div>
+            <div class="summary-box moderate">
+              <h3>0</h3>
+              <p>Moderate</p>
+            </div>
+            <div class="summary-box minor">
+              <h3>0</h3>
+              <p>Minor</p>
+            </div>
+          </div>
+          
+          <h2>Violations by Category</h2>
+        <div class="category">
+          <h3>Forms Issues (1)</h3>
+          <table>
+            <thead>
+              <tr>
+                <th>Rule</th>
+                <th>Impact</th>
+                <th>Description</th>
+                <th>Element</th>
+                <th>Fix</th>
+              </tr>
+            </thead>
+            <tbody>
+            <tr>
+              <td>button-name</td>
+              <td>critical</td>
+              <td>Ensure buttons have discernible text</td>
+              <td>
+                <div class="element-code"><button type="submit" class="search-submit">
+		<svg class="icon icon-search" aria-hidden="true" role="img"> <use xlink:href="https://harrylatino.com/wp-content/themes/wellington/assets/icons/genericons-neue.svg#search"></use> </svg>		<span class="screen-reader-text">Search</span>
+	</button></div>
+                <small>Selector: .search-submit</small>
+              </td>
+              <td><div class="fix">Fix any of the following:
+  Element does not have inner text that is visible to screen readers
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty
+  Element has no title attribute
+  Element does not have an implicit (wrapped) <label>
+  Element does not have an explicit <label>
+  Element's default semantics were not overridden with role="none" or role="presentation"</div></td>
+            </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="category">
+          <h3>Links Issues (1)</h3>
+          <table>
+            <thead>
+              <tr>
+                <th>Rule</th>
+                <th>Impact</th>
+                <th>Description</th>
+                <th>Element</th>
+                <th>Fix</th>
+              </tr>
+            </thead>
+            <tbody>
+            <tr>
+              <td>link-name</td>
+              <td>serious</td>
+              <td>Ensure links have discernible text</td>
+              <td>
+                <div class="element-code"><a href="https://harrylatino.com/2022/05/30/26-noticias-de-harry-potter-por-venir-tras-el-arribo-de-animales-fantasticos-3-a-hbo-max/" rel="bookmark"></div>
+                <small>Selector: #post-21764 > .tz-entry-image.entry-image > a[rel="bookmark"]</small>
+              </td>
+              <td><div class="fix">Fix all of the following:
+  Element is in tab order and does not have accessible text
+
+Fix any of the following:
+  Element does not have text that is visible to screen readers
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty
+  Element has no title attribute</div></td>
+            </tr>
+            <tr>
+              <td>link-name</td>
+              <td>serious</td>
+              <td>Ensure links have discernible text</td>
+              <td>
+                <div class="element-code"><a href="https://harrylatino.com/2022/05/29/animales-fantasticos-3-recibe-casi-395-millones-de-dolares-tras-ocho-fines-de-semana/" rel="bookmark"></div>
+                <small>Selector: #post-21757 > .tz-entry-image.entry-image > a[rel="bookmark"]</small>
+              </td>
+              <td><div class="fix">Fix all of the following:
+  Element is in tab order and does not have accessible text
+
+Fix any of the following:
+  Element does not have text that is visible to screen readers
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty
+  Element has no title attribute</div></td>
+            </tr>
+            <tr>
+              <td>link-name</td>
+              <td>serious</td>
+              <td>Ensure links have discernible text</td>
+              <td>
+                <div class="element-code"><a href="https://harrylatino.com/2022/05/28/pottermore-ofrece-gratis-los-ebooks-de-harry-potter-en-idioma-ucraniano/" rel="bookmark"></div>
+                <small>Selector: #post-21748 > .tz-entry-image.entry-image > a[rel="bookmark"]</small>
+              </td>
+              <td><div class="fix">Fix all of the following:
+  Element is in tab order and does not have accessible text
+
+Fix any of the following:
+  Element does not have text that is visible to screen readers
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty
+  Element has no title attribute</div></td>
+            </tr>
+            <tr>
+              <td>link-name</td>
+              <td>serious</td>
+              <td>Ensure links have discernible text</td>
+              <td>
+                <div class="element-code"><a href="https://harrylatino.com/2022/05/27/surge-explicacion-oficial-del-aspecto-de-las-manticoras-en-animales-fantasticos-3/" rel="bookmark"></div>
+                <small>Selector: #post-21738 > .tz-entry-image.entry-image > a[rel="bookmark"]</small>
+              </td>
+              <td><div class="fix">Fix all of the following:
+  Element is in tab order and does not have accessible text
+
+Fix any of the following:
+  Element does not have text that is visible to screen readers
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty
+  Element has no title attribute</div></td>
+            </tr>
+            <tr>
+              <td>link-name</td>
+              <td>serious</td>
+              <td>Ensure links have discernible text</td>
+              <td>
+                <div class="element-code"><a href="https://harrylatino.com/2022/05/26/actriz-revela-planes-de-animales-fantasticos-3-cancelados-por-la-pandemia/" rel="bookmark"></div>
+                <small>Selector: #post-21734 > .tz-entry-image.entry-image > a[rel="bookmark"]</small>
+              </td>
+              <td><div class="fix">Fix all of the following:
+  Element is in tab order and does not have accessible text
+
+Fix any of the following:
+  Element does not have text that is visible to screen readers
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty
+  Element has no title attribute</div></td>
+            </tr>
+            <tr>
+              <td>link-name</td>
+              <td>serious</td>
+              <td>Ensure links have discernible text</td>
+              <td>
+                <div class="element-code"><a href="https://harrylatino.com/2022/05/25/animales-fantasticos-3-seguira-proyectandose-en-cines-de-china-hasta-julio-de-2022/" rel="bookmark"></div>
+                <small>Selector: #post-21728 > .tz-entry-image.entry-image > a[rel="bookmark"]</small>
+              </td>
+              <td><div class="fix">Fix all of the following:
+  Element is in tab order and does not have accessible text
+
+Fix any of the following:
+  Element does not have text that is visible to screen readers
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty
+  Element has no title attribute</div></td>
+            </tr>
+            <tr>
+              <td>link-name</td>
+              <td>serious</td>
+              <td>Ensure links have discernible text</td>
+              <td>
+                <div class="element-code"><a href="https://harrylatino.com/2022/05/24/dvd-o-blu-ray-wb-explica-cuales-extras-trae-cada-version-de-animales-fantasticos-3/" rel="bookmark"></div>
+                <small>Selector: #post-21710 > .tz-entry-image.entry-image > a[rel="bookmark"]</small>
+              </td>
+              <td><div class="fix">Fix all of the following:
+  Element is in tab order and does not have accessible text
+
+Fix any of the following:
+  Element does not have text that is visible to screen readers
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty
+  Element has no title attribute</div></td>
+            </tr>
+            <tr>
+              <td>link-name</td>
+              <td>serious</td>
+              <td>Ensure links have discernible text</td>
+              <td>
+                <div class="element-code"><a href="https://harrylatino.com/2022/05/23/animales-fantasticos-los-secretos-de-dumbledore-llega-a-hbo-max-el-30-de-mayo/" rel="bookmark"></div>
+                <small>Selector: #post-21712 > .tz-entry-image.entry-image > a[rel="bookmark"]</small>
+              </td>
+              <td><div class="fix">Fix all of the following:
+  Element is in tab order and does not have accessible text
+
+Fix any of the following:
+  Element does not have text that is visible to screen readers
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty
+  Element has no title attribute</div></td>
+            </tr>
+            <tr>
+              <td>link-name</td>
+              <td>serious</td>
+              <td>Ensure links have discernible text</td>
+              <td>
+                <div class="element-code"><a href="https://harrylatino.com/2022/05/22/animales-fantasticos-3-reune-388-millones-de-dolares-en-su-septimo-fin-de-semana/" rel="bookmark"></div>
+                <small>Selector: #post-21707 > .tz-entry-image.entry-image > a[rel="bookmark"]</small>
+              </td>
+              <td><div class="fix">Fix all of the following:
+  Element is in tab order and does not have accessible text
+
+Fix any of the following:
+  Element does not have text that is visible to screen readers
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty
+  Element has no title attribute</div></td>
+            </tr>
+            <tr>
+              <td>link-name</td>
+              <td>serious</td>
+              <td>Ensure links have discernible text</td>
+              <td>
+                <div class="element-code"><a href="https://harrylatino.com/2022/05/21/lego-revelara-nuevos-sets-de-harry-potter-en-una-convencion-virtual-en-junio/" rel="bookmark"></div>
+                <small>Selector: #post-21658 > .tz-entry-image.entry-image > a[rel="bookmark"]</small>
+              </td>
+              <td><div class="fix">Fix all of the following:
+  Element is in tab order and does not have accessible text
+
+Fix any of the following:
+  Element does not have text that is visible to screen readers
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty
+  Element has no title attribute</div></td>
+            </tr>
+            </tbody>
+          </table>
+        </div>
+        </div>
+      </body>
+      </html>

@@ -1,0 +1,57 @@
+{
+  "name": "playwright-portfolio",
+  "version": "1.0.0",
+  "description": "Playwright POM TS framework",
+  "main": "index.js",
+  "scripts": {
+    "debug": "cross-env ENV=prod PWDEBUG=1 DEBUG=pw:api playwright test",
+    "test:ui": "cross-env ENV=prod playwright test --ui",
+    "test:staging": "cross-env ENV=staging playwright test",
+    "test:prod": "cross-env ENV=prod playwright test",
+    "prettier:format": "npx prettier 'src/**/*.ts' --write",
+    "eslint:format": "npx eslint --fix 'src/**/*.ts'"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://gitlab.bypgd.com/qa-taskforce/playwright-portfolio#"
+  },
+  "keywords": [],
+  "author": "Publicis Global Delivery",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://gitlab.bypgd.com/qa-taskforce/playwright-portfolio#"
+  },
+  "homepage": "https://gitlab.bypgd.com/qa-taskforce/playwright-portfolio#",
+  "devDependencies": {
+    "@eslint/js": "^8.2.0",
+    "@playwright/test": "^1.50.1",
+    "@types/node": "^22.5.4",
+    "axios": "^1.7.9",
+    "axe-core": "^4.10.3",
+    "cross-env": "^7.0.3",
+    "eslint": "^8.2.0",
+    "eslint-config-airbnb-base": "^15.0.0",
+    "eslint-config-airbnb-typescript": "^18.0.0",
+    "eslint-config-prettier": "^9.1.0",
+    "eslint-plugin-prettier": "^5.2.1",
+    "globals": "^15.11.0",
+    "pixelmatch": "^6.0.0",
+    "playwright": "^1.50.1",
+    "pngjs": "^7.0.0",
+    "typescript-eslint": "7.18.0",
+    "winston": "^3.14.2",
+    "yaml": "^2.5.1"
+  },
+  "dependencies": {
+    "@typescript-eslint/parser": "^7.0.0",
+    "dotenv": "^16.4.5",
+    "eslint-plugin-import": "^2.25.2",
+    "fs-extra": "^11.3.0",
+    "lighthouse": "^12.3.0",
+    "pdf-lib": "^1.17.1",
+    "pdf-parse": "^1.1.1",
+    "playwright-lighthouse": "^4.0.0",
+    "fast-csv": "^5.0.2",
+    "prettier": "^3.3.3"
+  }
+}

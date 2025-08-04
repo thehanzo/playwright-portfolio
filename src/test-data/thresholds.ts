@@ -1,0 +1,6 @@
+export const thresholds = {
+    performance: 80,
+        accessibility: 80,
+        'best-practices': 80,
+        seo: 80
+}
